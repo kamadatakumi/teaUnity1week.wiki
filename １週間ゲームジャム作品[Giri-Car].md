@@ -17,7 +17,7 @@
 **Text等の文字全般のフォント。標準のArialだと日本語が入らなかったので変更。**<br>
 ## 参考にさせてもらった書籍+サイト<br>
 #### [Unityの教科書 Unity 2017完全対応版 2D&3Dスマートフォンゲーム入門講座 (Entertainment&IDEA)](http://amzn.asia/2Y5ABHP)<br>
-Unityの基礎知識部分+ゲームの基本部分。<br>
+**Unityの基礎知識部分+ゲームの基本部分。**<br>
 #### [【unity】WebGLビルド方法](http://blog.naichilab.com/entry/2017/04/29/125527)<br>[【unity】unityroomに投稿する方法](http://blog.naichilab.com/entry/how-to-upload-unityroom)<br>[naichilab/unityroom-tweet](https://github.com/naichilab/unityroom-tweet)<br>[【Unity、WebGL】なるべく簡単にオンラインランキング機能をつけるサンプル](http://blog.naichilab.com/entry/webgl-simple-ranking)<br>
 **unityroomに投稿する際の方法+追加要素等。[naichi](https://twitter.com/naichilab)さんの[ブログ](http://blog.naichilab.com/)から。**<br>
 #### [Unity – 効果音（SE）を再生する方法。複数の音を鳴らすサンプルコードも用意しました](https://increment-log.com/unity-sound-se-play/)<br>

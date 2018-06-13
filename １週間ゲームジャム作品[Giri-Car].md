@@ -4,7 +4,7 @@
 #### [Unityの教科書](http://amzn.asia/2Y5ABHP) に載っていた[SwipeCar]:chapter4-143p~178p<br>
 # 使用アセット<br>
 #### [Background Car - Free](https://assetstore.unity.com/packages/3d/vehicles/land/background-car-free-87053)<br>
-**車のアセット。一緒に駐車場もついている。**<br>
+車のアセット。一緒に駐車場もついている。**<br>
 #### [Cloth animation based Flag](https://assetstore.unity.com/packages/3d/props/exterior/cloth-animation-based-flag-65842)<br>
 **ゴール地点の旗のアセット。**<br>
 #### [Grass Road Race](https://assetstore.unity.com/packages/3d/environments/roadways/grass-road-race-46974)<br>

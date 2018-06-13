@@ -25,10 +25,10 @@ Unityの基礎知識部分+ゲームの基本部分。<br>
 #### [KeyCode.Enter - Unity Answers](https://answers.unity.com/questions/1080973/keycodeenter.html)<br>
 **KeyCode.Enterとできなかったので調べた。**<br>
 ## 反省点<br>
-**・途中途中で、using UnityEngine.UIをよく忘れてエラーが発生して時間をくっていたので、<br>テキスト等をスクリプトで変更する場合は気を付ける。**<br>
-**・公開後に気付いたが失敗と表示された後のツイートやランキングがうまく変更されていない。<br>(本当はランキングは入力不可、ツイートは結果は失敗でした。の予定)**<br>
-**・[TextMesh Pro](https://assetstore.unity.com/packages/essentials/beta-projects/textmesh-pro-84126)をまともに表示させられなかった。(日本語)<br>**
-**・[Pafu](https://twitter.com/PafuOfDuck)さんのunity1week一挙プレイ放送！の方でプレイしてもらった時に<br>教えてもらったのだが、ランキング登録時に大文字を入力しようとして<br>Shiftを押すとツイート画面に飛んでしまう。<br>(ランキング登録時にツイートに飛ぶのを切るか、Shiftを左か右だけにするべき?)**
+#### ・途中途中で、using UnityEngine.UIをよく忘れてエラーが発生して時間をくっていたので、<br>テキスト等をスクリプトで変更する場合は気を付ける。<br>
+#### ・公開後に気付いたが失敗と表示された後のツイートやランキングがうまく変更されていない。<br>(本当はランキングは入力不可、ツイートは結果は失敗でした。の予定)<br>
+#### ・[TextMesh Pro](https://assetstore.unity.com/packages/essentials/beta-projects/textmesh-pro-84126)をまともに表示させられなかった。(日本語)<br>
+#### ・[Pafu](https://twitter.com/PafuOfDuck)さんのunity1week一挙プレイ放送！の方でプレイしてもらった時に<br>教えてもらったのだが、ランキング登録時に大文字を入力しようとして<br>Shiftを押すとツイート画面に飛んでしまう。<br>(ランキング登録時にツイートに飛ぶのを切るか、Shiftを左か右だけにするべき?)**
 
 
 

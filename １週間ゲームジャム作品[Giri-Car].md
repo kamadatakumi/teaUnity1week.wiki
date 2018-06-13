@@ -1,5 +1,5 @@
 # 作ったゲーム名<br>
-**[Giri Car]**(https://unityroom.com/games/giri_car)<br>
+*[Giri Car](https://unityroom.com/games/giri_car)*<br>
 # ゲームイメージの参考にしたもの<br>
 #### [Unityの教科書](http://amzn.asia/2Y5ABHP) に載っていた[SwipeCar]:chapter4-143p~178p<br>
 使用アセット<br>

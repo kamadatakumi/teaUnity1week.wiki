@@ -15,8 +15,7 @@
 **unityroomに投稿する際の方法+追加要素等。[naichi](https://twitter.com/naichilab)さんの[ブログ](http://blog.naichilab.com/)から。**<br>
 #### [Unity – 効果音（SE）を再生する方法。複数の音を鳴らすサンプルコードも用意しました](https://increment-log.com/unity-sound-se-play/)<br>効果音を成功、失敗時等複数鳴らすために。教科書のほうだとうまくいかなかったため。<br>
 #### [KeyCode.Enter - Unity Answers](https://answers.unity.com/questions/1080973/keycodeenter.html)<br>`KeyCode.Enter`とできなかったので調べた。<br>
-#### UnityのWebGLで日本語を表示する
-https://qiita.com/tsubaki_t1/items/93e4b91b830729cd93a4
+#### [UnityのWebGLで日本語を表示する](https://qiita.com/tsubaki_t1/items/93e4b91b830729cd93a4)
 標準フォントだと日本語が入らないの話。
 ## 反省点<br>
 #### ・途中途中で、`using UnityEngine.UI`をよく忘れてエラーが発生して<br>時間をくっていたので、テキスト等をスクリプトで変更する場合は気を付ける。<br>
